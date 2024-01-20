@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [Introduction](#introduction)
+1. [Code Snippets](#Code-Snippets)
 2. [Getting Started](#getting-started)
    - [Prerequisites](#prerequisites)
    - [Installation](#installation)
@@ -8,7 +8,7 @@
 4. [Contributing](#contributing)
 5. [License](#license)
 
-## Introduction
+## Code Snippets
 
 Provide a brief introduction to your project. Explain its purpose, goals, and any important background information.
 
