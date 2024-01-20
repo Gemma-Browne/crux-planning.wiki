@@ -1,7 +1,7 @@
 ## Table of Contents
 
 1. [Code Snippets](#Code-Snippets)
-2. [Getting Started](#getting-started)
+2. [Standards & Guidelines](#Standards-Guidelines)
    - [Prerequisites](#prerequisites)
    - [Installation](#installation)
 3. [Usage](#usage)
@@ -12,7 +12,7 @@
 
 Provide a brief introduction to your project. Explain its purpose, goals, and any important background information.
 
-## Getting Started
+## Standards & Guidelines
 
 Include information on how to get started with your project. This section should cover:
 
